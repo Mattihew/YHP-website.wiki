@@ -1,4 +1,4 @@
-# [Password Salting and Hashing](https://crackstation.net/hashing-security.htm#properhashing)
+# Password Salting and Hashing
 Referenced from https://crackstation.net/hashing-security.htm#properhashing
 
 [How NOT to store passwords](https://www.youtube.com/watch?v=8ZtInClXe1Q)
