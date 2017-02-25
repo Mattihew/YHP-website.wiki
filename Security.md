@@ -1,5 +1,7 @@
 # [Password Salting and Hashing](https://crackstation.net/hashing-security.htm#properhashing)
+Referenced from https://crackstation.net/hashing-security.htm#properhashing
 
+[How NOT to store passwords](https://www.youtube.com/watch?v=8ZtInClXe1Q)
 ## To Store a Password
 
 [Generate a long random salt using a CSPRNG.](http://docs.oracle.com/javase/6/docs/api/java/security/SecureRandom.html)
