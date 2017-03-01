@@ -1,5 +1,5 @@
 Users:
 
-|user_name|user_pass|user_id|forename|surname|address_id|
-|---------|---------|-------|--------|-------|----------|
-| String  | String  | UUID  | String | String| UUID     |
+|user_id|user_pass|user_name|forename|surname|address_id|
+|-------|---------|---------|--------|-------|----------|
+| String| String  | String  | String | String| String   |
