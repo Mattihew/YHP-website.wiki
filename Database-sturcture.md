@@ -6,15 +6,15 @@ Users:
 
 ## Products SQL
 
-CREATE TABLE products (
-    product_id character(36) NOT NULL,
-    name character varying(36),
-    description character varying(200),
-    type character varying(36),
-    price character varying(8),
-    quantity integer,
-    image_url character varying(36)
-);
+`CREATE TABLE products (`
+    `product_id character(36) NOT NULL,`
+    `name character varying(36),`
+    `description character varying(200),`
+    `type character varying(36),`
+    `price character varying(8),`
+    `quantity integer,`
+    `image_url character varying(36)`
+`);`
 
 
-ALTER TABLE products OWNER TO "YHPuser";
+`ALTER TABLE products OWNER TO "YHPuser";`
