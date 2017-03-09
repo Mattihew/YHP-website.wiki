@@ -11,7 +11,7 @@ Users:
     name character varying(36),
     description character varying(200),
     type character varying(36),
-    price character integer,
+    price integer,
     quantity integer,
     image_url character varying(36)
 );`
